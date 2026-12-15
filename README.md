@@ -1,11 +1,11 @@
 ## 👋 About Me
 
-**Adrian A. Guzman-Gonzalvo** — AI Automation & Financial Systems Engineer based in **Riverview, FL**. I combine **15+ years of finance operations** expertise with modern software engineering to build intelligent, scalable solutions.
+**Adrian A. Guzman-Gonzalvo** — AI Automation & Financial Systems professional based in **Riverview, FL**. I combine **15+ years of finance operations** expertise with modern software engineering to build intelligent, scalable solutions.
 
 ### 🏢 Professional Experience
 
-- **Multisoft** — Accounting Software Development: Designing and maintaining enterprise accounting solutions, with deep expertise in **NetSuite** integrations and financial automation.
-- **15+ Years in Finance Operations** — End-to-end financial processes including accounting, reconciliations, reporting, compliance, and regulatory filings.
+- **Multisoft** — Accounting Software Development: Accounting software development and SQL reporting. My subsequent finance operations experience includes working with NetSuite.
+- **15+ Years in Finance Operations** — End-to-end financial processes including accounting, reconciliations, reporting, and collections.
 
 ### 🛠️ Tech Stack & Independent Projects
 
@@ -17,11 +17,11 @@ Leveraging **Claude Code · Codex** for AI-powered development workflows.
 
 | Project | Description |
 |---|---|
-| **[RoadReady Compliance](https://github.com/AdrianGuzmanGonzalvo/roadready-compliance)** | Compliance automation platform for financial services |
-| **[SanSavingClub](https://github.com/AdrianGuzmanGonzalvo/SanSavingClub)** | Personal finance savings tracker for the San Antonio community |
+| **[RoadReady Compliance](https://github.com/AdrianGuzmanGonzalvo/roadready-compliance)** | Driver qualification and Article 19-A compliance workflow software |
+| **[SanSavingClub](https://github.com/AdrianGuzmanGonzalvo/SanSavingClub)** | Savings club application built with Next.js |
 | **[MLB Win Predictor](https://github.com/AdrianGuzmanGonzalvo/mlb-win-predictor)** | Machine learning-based MLB game win-probability predictor |
 | **[AG Systems Website](https://github.com/AdrianGuzmanGonzalvo/ag-systems-website)** | Marketing landing page for AG Systems digital solutions |
-| **[Mega Solutions Website](https://github.com/AdrianGuzmanGonzalvo/mega-solutions-website)** | Business website for Mega Solutions notary & immigration services |
+| **[Mega Solutions Website](https://github.com/AdrianGuzmanGonzalvo/mega-solutions-website)** | Business website for Mega Solutions |
 
 ### 📦 Other Notable Projects (Summarized)
 
